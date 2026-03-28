@@ -1,0 +1,332 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0a0a0f;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ===== PARTICLES ===== */
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10,10,15,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #8a2be2;
+  box-shadow: 0 0 15px #8a2be2;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8a2be2;
+}
+
+/* BOTÃO NAV */
+.btn-integrantes {
+  background: linear-gradient(135deg, #8a2be2, #a855f7);
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(138,43,226,0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* EFEITO BRILHO PASSANDO */
+.btn-integrantes::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.3), transparent);
+  top: 0;
+  left: -100%;
+  transition: 0.5s;
+}
+
+.btn-integrantes:hover::before {
+  left: 100%;
+}
+
+/* HOVER */
+.btn-integrantes:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 20px rgba(168,85,247,0.8);
+}
+
+/* CLIQUE */
+.btn-integrantes:active {
+  transform: scale(0.95);
+}
+
+/* EMOJI */
+.btn-integrantes span {
+  font-size: 18px;
+}
+
+.btn-integrantes:hover {
+  background: #a855f7;
+  transform: scale(1.05);
+}
+
+/* ===== HEADER ===== */
+header {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+  position: relative;
+  z-index: 2;
+}
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+header p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+header button {
+  width: 180px;
+  padding: 12px;
+  border: none;
+  background: #8a2be2;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  transform: scale(1.05);
+  background: #a855f7;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 80px 10%;
+  position: relative;
+  z-index: 2;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #8a2be2;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: linear-gradient(145deg, #111, #1a1a2e);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px;
+  width: 230px;
+  display: inline-block;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(138,43,226,0.3);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px rgba(138,43,226,0.8);
+}
+
+/* ===== BENEFICIOS ===== */
+#beneficios ul {
+  list-style: none;
+}
+
+#beneficios li {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* ===== CHAT BOTÃO ===== */
+.chat-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #8a2be2;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #8a2be2;
+  z-index: 20;
+  transition: 0.3s;
+}
+
+.chat-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ===== CHAT POPUP ===== */
+.chat-popup {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 320px;
+  height: 420px;
+  background: #111;
+  border-radius: 12px;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 20;
+  box-shadow: 0 0 20px rgba(138,43,226,0.6);
+}
+
+/* HEADER CHAT */
+.chat-header {
+  background: #8a2be2;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* MENSAGENS */
+#chatBox {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#chatBox p {
+  margin: 8px 0;
+}
+
+/* INPUT */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #333;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #1a1a2e;
+  color: white;
+}
+
+.chat-input button {
+  padding: 10px;
+  border: none;
+  background: #8a2be2;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  z-index: 30;
+}
+
+.modal-content {
+  background: #111;
+  margin: 5% auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+/* INTEGRANTES */
+.integrantes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.user img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #8a2be2;
+  transition: 0.3s;
+}
+
+.user img:hover {
+  transform: scale(1.1);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0a0a0f;
+  color: #aaa;
+}
+
+#bgText {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}

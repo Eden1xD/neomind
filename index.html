@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA na Administração</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PARTICULAS -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+
+<!-- FUNDO -->
+<div id="particles-js"></div>
+<canvas id="bgText"></canvas>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+    <span>NeoMind</span>
+  </div>
+
+</nav>
+
+<!-- HEADER -->
+<header>
+  <h1 id="typing"></h1>
+  <p>A Inteligência Artificial revolucionando empresas e decisões estratégicas</p>
+  <button onclick="scrollToSection()">Explorar Sistema</button>
+</header>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <h2>O que é Inteligência Artificial?</h2>
+  <p>
+    Inteligência Artificial é a tecnologia que permite que sistemas analisem dados,
+    aprendam padrões e tomem decisões automaticamente.
+  </p>
+
+  <h2>IA na Administração</h2>
+  <p>
+    A IA otimiza processos, reduz custos e melhora decisões com base em dados.
+  </p>
+</section>
+
+<!-- SISTEMAS -->
+<section id="sistemas">
+  <h2>Sistemas Inteligentes de IA</h2>
+
+  <div class="card">
+    <h3>Tomada de Decisão</h3>
+    <p>Sugere decisões com base em dados.</p>
+  </div>
+
+  <div class="card">
+    <h3>Análise de Mercado</h3>
+    <p>Prevê tendências.</p>
+  </div>
+
+  <div class="card">
+    <h3>Automação</h3>
+    <p>Automatiza tarefas.</p>
+  </div>
+
+  <div class="card">
+    <h3>Chatbot</h3>
+    <p>Atendimento automático.</p>
+  </div>
+
+  <div class="card">
+    <h3>Previsão</h3>
+    <p>Planejamento estratégico.</p>
+  </div>
+
+</section>
+
+<!-- BENEFÍCIOS -->
+<section id="beneficios">
+  <h2>Benefícios da IA</h2>
+  <ul>
+    <li>✔ Aumento de produtividade</li>
+    <li>✔ Redução de custos</li>
+    <li>✔ Melhor decisão</li>
+    <li>✔ Automação</li>
+    <li>✔ Crescimento</li>
+  </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Aluno:</strong> Mateus, Yara, Jonatas, Lucas, Ricardo, Thiago</p>
+  <p><strong>Série:</strong> 2D</p>
+  <p><strong>Escola:</strong> Altina Julia de Oliveira</p>
+</footer>
+
+<!-- BOTÃO CHAT -->
+<div class="chat-toggle" onclick="toggleChat()">💬</div>
+
+<!-- CHAT REAL (AGORA ÚNICO) -->
+<div class="chat-popup" id="chatPopup">
+  <div class="chat-header">
+    <span>NeoMind IA</span>
+    <button onclick="toggleChat()">X</button>
+  </div>
+
+  <div id="chatBox"></div>
+
+  <div class="chat-input">
+    <input type="text" id="chatInput" placeholder="Digite algo...">
+    <button onclick="responder()">Enviar</button>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modalIntegrantes">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">×</span>
+    <h2>Integrantes do Grupo</h2>
+
+    <div class="integrantes">
+      <div class="user"><img src="img1.jpg"><p>Nome 1</p></div>
+      <div class="user"><img src="img2.jpg"><p>Nome 2</p></div>
+      <div class="user"><img src="img3.jpg"><p>Nome 3</p></div>
+      <div class="user"><img src="img4.jpg"><p>Nome 4</p></div>
+      <div class="user"><img src="img5.jpg"><p>Nome 5</p></div>
+      <div class="user"><img src="img6.jpg"><p>Nome 6</p></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
